@@ -25,7 +25,9 @@ DEBUG = False
 ALLOWED_HOSTS = [
     "learning-management-system-nalanda-open-l069.onrender.com",
     "localhost",
-    "127.0.0.1"
+    "127.0.0.1",
+    ".vercel.app",
+    "univer-of-world.vercel.app"
 ]
 
 
