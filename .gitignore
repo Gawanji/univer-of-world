@@ -14,3 +14,6 @@ venv/
 # Misc files
 *.log
 *.DS_Store
+
+# Static files
+staticfiles/
